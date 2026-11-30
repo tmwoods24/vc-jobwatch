@@ -52,6 +52,20 @@ class FakeGSheet(sheets.GSheet):
     def batch(self, requests):
         self.requests.extend(requests)
 
+    def write_cells(self, title, cells):
+        import re as _re
+        ws = self.ws(title)
+        for a1, v in cells:
+            m = _re.match(r"([A-Z]+)(\d+)", a1)
+            c = 0
+            for ch in m.group(1):
+                c = c * 26 + ord(ch) - 64
+            r, c = int(m.group(2)) - 1, c - 1
+            row = ws.rows[r]
+            while len(row) <= c:
+                row.append("")
+            row[c] = v
+
 
 def job(i, title="Chief of Staff", company="Acme", score=8):
     return Job(source="FirstMark", group="vc", external_id=str(i), title=title, company=company,
@@ -164,3 +178,48 @@ def test_backfill_with_checkbox_padding_merges_reports(tmp_path, monkeypatch):
     assert kin[J["Score"]] == "8" and kin[J["Added"]] == "2026-10-27"   # scored copy, first-seen date
     m.backfill_sheet(gs, {})                                            # no-op once jobs exist
     assert sheets.job_count(gs) == 3
+
+
+
+def test_blank_scores_get_filled_in(monkeypatch):
+    """Rows added while scoring was broken (blank Score) are scored on the next run/sync."""
+    import jobwatch.__main__ as m
+    gs = FakeGSheet()
+    gs.pad_checkboxes = 50
+    sheets.setup(gs)
+    sheets.add_jobs(gs, [job(1, "Chief of Staff", "Kinstead", score=None), job(2, "VC Associate", "Lux", score=7)],
+                    "2026-11-30")
+    pending = sheets.unscored_jobs(gs)
+    assert [j.company for _, j in pending] == ["Kinstead"]
+
+    def fake_score(jobs, cfg, profile, feedback=""):
+        for j in jobs:
+            j.score, j.reason = 8, "Strategic CoS"
+        return {"scored": len(jobs), "attempted": len(jobs), "error": ""}
+    monkeypatch.setattr(m, "score_jobs", fake_score)
+    assert m.rescore_sheet(gs, {"scoring": {"enabled": True}}) == 1
+    kin = [r for r in gs.values("Jobs")[1:] if r[J["Company"]] == "Kinstead"][0]
+    assert kin[J["Score"]] == "8" and kin[J["Why it might fit"]] == "Strategic CoS"
+    assert sheets.unscored_jobs(gs) == []
+
+
+def test_bad_api_key_is_reported_not_silent(monkeypatch):
+    import requests
+    from jobwatch import scoring
+    from jobwatch.report import build_html
+    calls = []
+
+    class R:
+        status_code = 401
+
+        def raise_for_status(self):
+            raise requests.HTTPError("401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages")
+
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "bad")
+    monkeypatch.setattr(scoring.requests, "post", lambda *a, **k: calls.append(1) or R())
+    jobs = [job(i, score=None) for i in range(45)]
+    res = scoring.score_jobs(jobs, {"scoring": {"batch_size": 20}}, "profile")
+    assert res["scored"] == 0 and "rejected (401)" in res["error"]
+    assert len(calls) == 1                          # stops after the first rejected batch
+    html = build_html(jobs, [], {}, "2026-11-30", warning="Fit scoring failed: " + res["error"])
+    assert "Not ranked this week" in html

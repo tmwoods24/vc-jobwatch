@@ -100,6 +100,12 @@ class GSheet:
     def write(self, title: str, a1: str, rows: list[list]):
         self.ws(title).update(rows, a1, value_input_option="USER_ENTERED")
 
+    def write_cells(self, title: str, cells: list[tuple[str, object]]):
+        """cells: [(a1, value), ...] written in one request."""
+        if cells:
+            self.ws(title).batch_update([{"range": a1, "values": [[v]]} for a1, v in cells],
+                                        value_input_option="USER_ENTERED")
+
     def batch(self, requests: list[dict]):
         if requests:
             self.ss.batch_update({"requests": requests})
@@ -271,6 +277,37 @@ def add_jobs(gs: GSheet, jobs: list[Job], today: str, added: dict[str, str] | No
     if fresh:
         gs.batch(validation_requests(gs))  # make sure new rows carry the dropdown/checkbox
     return len(fresh)
+
+
+def unscored_jobs(gs: GSheet) -> list[tuple[int, Job]]:
+    """Jobs on the Jobs tab with a blank Score, as (sheet row number, Job). Used to fill in scores
+    that a run couldn't get (e.g. the API key was broken that week)."""
+    out = []
+    for i, r in enumerate(gs.values(JOBS_TAB)[1:], start=2):
+        r = r + [""] * (len(JOBS_HEADERS) - len(r))
+        if not r[J["Title"]].strip() or str(r[J["Score"]]).strip():
+            continue
+        boards = (r[J["Investors / board"]] or "").split(" (investors: ")
+        source = boards[0].split(",")[0].strip() or "Tracker"
+        investors = boards[1].rstrip(")").split(", ") if len(boards) > 1 else []
+        loc = r[J["Location"]]
+        out.append((i, Job(
+            source=source, group="vc", external_id=r[J["Job ID"]].split(":", 1)[-1] or str(i),
+            title=r[J["Title"]], company=r[J["Company"]], url=r[J["Link"]],
+            locations=[loc] if loc else [], remote="remote" in loc.lower(), salary=r[J["Pay"]],
+            funds=[source] + [x for x in investors if x])))
+    return out
+
+
+def write_scores(gs: GSheet, rows: list[tuple[int, Job]]) -> int:
+    cells = []
+    for rownum, j in rows:
+        if j.score is None:
+            continue
+        cells.append((f"{col(J['Score'])}{rownum}", j.score))
+        cells.append((f"{col(J['Why it might fit'])}{rownum}", _safe(j.reason)))
+    gs.write_cells(JOBS_TAB, cells)
+    return len(cells) // 2
 
 
 def _truthy(v: str) -> bool:

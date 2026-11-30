@@ -90,20 +90,28 @@ def run(args) -> int:
             log.error("Google Sheet unavailable: %s", e)
             gs = None
 
+    scoring_problem = ""
     if new and cfg.get("scoring", {}).get("enabled") and not args.no_score:
         profile_path = ROOT / cfg["scoring"].get("profile_file", "profile.md")
-        score_jobs(new, cfg, profile_path.read_text() if profile_path.exists() else "", feedback)
+        res = score_jobs(new, cfg, profile_path.read_text() if profile_path.exists() else "", feedback)
+        if res["error"] and res["scored"] < res["attempted"]:
+            scoring_problem = (f"Fit scoring failed for {res['attempted'] - res['scored']} of {res['attempted']} jobs: "
+                               f"{res['error']} Unscored jobs will be scored automatically once it works.")
+            log.error(scoring_problem)
 
     if gs and not args.dry_run:
         try:
             backfill_sheet(gs, cfg)
             added = sheets.add_jobs(gs, new, today)
             log.info("Tracker: added %d jobs to the Jobs tab", added)
+            if not scoring_problem and not args.no_score:
+                rescore_sheet(gs, cfg, feedback)
         except Exception as e:
             log.error("Could not add jobs to the sheet: %s", e)
 
     html_out = build_html(new, health, cfg, today, period=period,
-                          sheet_url=sheets.sheet_url() if gs else None, learning=fb_counts)
+                          sheet_url=sheets.sheet_url() if gs else None, learning=fb_counts,
+                          warning=scoring_problem)
     text_out = build_text(new, cfg)
     out_dir = ROOT / cfg.get("report", {}).get("output_dir", "reports")
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -115,6 +123,8 @@ def run(args) -> int:
     if not args.no_email:
         top = sum(1 for j in new if (j.score or 0) >= 7)
         subject = f"{cfg.get('report', {}).get('title', 'Job watch')}: {len(new)} new" + (f", {top} strong" if top else "")
+        if scoring_problem:
+            subject += " (UNSCORED: scoring failed)"
         try:
             send_report(subject, html_out, text_out)
         except Exception as e:
@@ -166,6 +176,24 @@ def backfill_sheet(gs, cfg: dict | None = None) -> None:
     log.info("Tracker: backfilled %d jobs from %d earlier report(s)", n, len(set(first_seen.values())))
 
 
+def rescore_sheet(gs, cfg: dict, feedback: str = "") -> int:
+    """Score any rows on the Jobs tab whose Score is blank, and write the scores back."""
+    if not cfg.get("scoring", {}).get("enabled"):
+        return 0
+    rows = sheets.unscored_jobs(gs)
+    if not rows:
+        return 0
+    profile_path = ROOT / cfg["scoring"].get("profile_file", "profile.md")
+    cap = cfg["scoring"].get("max_jobs", 400)
+    rows = rows[:cap]
+    log.info("Tracker: scoring %d rows that have no score yet", len(rows))
+    res = score_jobs([j for _, j in rows], dict(cfg, scoring=dict(cfg["scoring"], max_jobs=len(rows))),
+                     profile_path.read_text() if profile_path.exists() else "", feedback)
+    n = sheets.write_scores(gs, rows)
+    log.info("Tracker: filled in %d scores%s", n, f" ({res['error']})" if res["error"] else "")
+    return n
+
+
 def today_iso() -> str:
     return dt.date.today().isoformat()
 
@@ -183,6 +211,7 @@ def sync_cmd(args) -> int:
     backfill_sheet(gs, cfg)
     n = sheets.sync_applied(gs, dt.date.today().isoformat())
     log.info("Copied %d newly applied jobs to Applications", n)
+    rescore_sheet(gs, cfg, sheets.feedback_prompt(sheets.read_feedback(gs)))
     return 0
 
 

@@ -44,13 +44,15 @@ def _describe(i: int, j: Job) -> str:
     return " | ".join(parts)
 
 
-def score_jobs(jobs: list[Job], cfg: dict, profile: str, feedback: str = "") -> None:
+def score_jobs(jobs: list[Job], cfg: dict, profile: str, feedback: str = "") -> dict:
+    """Scores jobs in place. Returns {"scored": n, "attempted": n, "error": str} so callers can flag failures."""
     sc = cfg.get("scoring", {})
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         log.warning("ANTHROPIC_API_KEY not set; skipping fit scoring")
-        return
+        return {"scored": 0, "attempted": len(jobs), "error": "ANTHROPIC_API_KEY is not set"}
     todo = jobs[: sc.get("max_jobs", 200)]
+    last_error = ""
     size = sc.get("batch_size", 20)
     for start in range(0, len(todo), size):
         batch = todo[start:start + size]
@@ -71,6 +73,24 @@ def score_jobs(jobs: list[Job], cfg: dict, profile: str, feedback: str = "") -> 
             apply_scores(batch, text)
         except Exception as e:  # keep the report going if scoring hiccups
             log.error("Scoring batch %d failed: %s", start // size + 1, e)
+            last_error = _explain(e)
+            if "401" in str(e) or "403" in str(e):
+                break  # a bad key fails every batch; don't keep trying
+    scored = sum(1 for j in todo if j.score is not None)
+    return {"scored": scored, "attempted": len(todo), "error": last_error if scored < len(todo) else ""}
+
+
+def _explain(e: Exception) -> str:
+    msg = str(e)
+    if "401" in msg:
+        return "the Anthropic API key was rejected (401). Create a new key and update the ANTHROPIC_API_KEY secret."
+    if "403" in msg:
+        return "the Anthropic API key isn't allowed to use this model (403)."
+    if "400" in msg:
+        return "the Anthropic API refused the request (400). This usually means the credit balance ran out."
+    if "429" in msg or "529" in msg:
+        return "the Anthropic API was rate-limited or overloaded; unscored jobs will be retried next run."
+    return msg[:200]
 
 
 def apply_scores(batch: list[Job], text: str) -> None:

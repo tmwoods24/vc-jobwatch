@@ -77,7 +77,7 @@ def bucket(jobs: list[Job], min_score: int) -> dict[str, list[Job]]:
 
 def build_html(jobs: list[Job], health: list[dict], cfg: dict, run_date: str | None = None,
                period: str = "since last week", sheet_url: str | None = None,
-               learning: dict | None = None) -> str:
+               learning: dict | None = None, warning: str = "") -> str:
     run_date = run_date or dt.date.today().isoformat()
     min_score = cfg.get("scoring", {}).get("min_score_in_report", 4)
     b = bucket(jobs, min_score)
@@ -108,6 +108,11 @@ def build_html(jobs: list[Job], health: list[dict], cfg: dict, run_date: str | N
         fail_html = (f'<p style="color:#b3261e;font-size:13px;margin:8px 0 0"><b>Could not read:</b> '
                      + "; ".join(f'{_e(h["name"])} ({_e(h["error"])[:120]})' for h in failed) + "</p>")
 
+    warn_html = ""
+    if warning:
+        warn_html = (f'<div style="margin:14px 0 0;padding:10px 14px;border-radius:8px;background:#fdecea;'
+                     f'border:1px solid #f5c2c0;color:#8a1c14;font-size:14px"><b>Not ranked this week.</b> '
+                     f'{_e(warning)}</div>')
     tracker = ""
     if sheet_url:
         n_rated = sum((learning or {}).get(k, 0) for k in ("good", "maybe", "bad"))
@@ -128,7 +133,7 @@ def build_html(jobs: list[Job], health: list[dict], cfg: dict, run_date: str | N
 <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:{MUTED}">{_e(run_date)}</div>
 <h1 style="font-size:22px;margin:4px 0 6px">{_e(title)}</h1>
 <div style="font-size:14px;color:{MUTED}">{_e(summary)}{' · ranked by Claude fit score' if scored else ''}</div>
-{tracker}
+{warn_html}{tracker}
 {body}
 <h2 style="font-size:14px;color:{MUTED};margin:32px 0 6px">Boards checked</h2>
 <table role="presentation" cellpadding="0" cellspacing="0" style="font-size:12px;color:{MUTED}">

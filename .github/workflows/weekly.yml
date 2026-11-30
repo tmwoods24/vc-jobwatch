@@ -2,9 +2,9 @@ name: Weekly job watch
 
 on:
   schedule:
-    # Mondays 11:43 UTC = 6:43am Central / 7:43am Eastern (standard time).
-    # GitHub cron is UTC-only and can run a few minutes late.
-    - cron: "43 11 * * 1"
+    # Sundays 23:43 UTC = 6:43pm Eastern Sunday. GitHub has been starting scheduled runs 8-11 hours
+    # late, so this lands Sunday night or early Monday instead of Monday evening.
+    - cron: "43 23 * * 0"
   workflow_dispatch:        # "Run workflow" button in the Actions tab
     inputs:
       report_all:
