@@ -18,8 +18,8 @@
   "tags": [
    "Manager/Senior Manager"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Channel partnerships is a sales/BD-type role at Justworks; not strategic finance, CoS or VC. Low fit.",
   "also_on": []
  },
  {
@@ -42,8 +42,8 @@
   "tags": [
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 4,
+  "reason": "Strategy & ops at Stedi (healthcare payer focus) is plausible and remote allows NYC, but the Growth tag suggests a GTM/payer-ops skew, not finance or capital strategy.",
   "also_on": []
  },
  {
@@ -68,8 +68,8 @@
    "Director/Senior Director",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Deployment strategy director is a senior customer-deployment role, SF-based, and outside target roles. Not a fit.",
   "also_on": [
    "a16z"
   ]
@@ -96,8 +96,8 @@
    "Director/Senior Director",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Director-level customer deployment role tied to Kaiser, SF-based. Wrong function, wrong level, wrong location.",
   "also_on": [
    "a16z"
   ]
@@ -124,35 +124,11 @@
    "Director/Senior Director",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Texas-based director deployment role; wrong function, seniority and location.",
   "also_on": [
    "a16z"
   ]
- },
- {
-  "source": "FirstMark",
-  "group": "vc",
-  "external_id": "99575011",
-  "title": "Accont Manager, Partnerships (SMB)",
-  "company": "Vendelux",
-  "url": "https://jobs.firstmark.com/companies/vendelux/jobs/99575011-accont-manager-partnerships-smb",
-  "locations": [
-   "New York, NY, USA"
-  ],
-  "remote": false,
-  "posted": "2026-11-11",
-  "salary": "$120k-140k/yr",
-  "funds": [
-   "FirstMark"
-  ],
-  "tags": [
-   "series_b",
-   "mid_senior"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
  },
  {
   "source": "Lerer Hippeau",
@@ -175,8 +151,8 @@
   "tags": [
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "Program accreditation strategy is a healthcare compliance/ops function at Oscar. NYC, but not finance, CoS or investing, so weak.",
   "also_on": [
    "Thrive Capital",
    "General Catalyst"
@@ -201,8 +177,8 @@
   "tags": [
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 5,
+  "reason": "NYC growth strategy & ops manager at an early company; in range on level but growth-focused, so scope is unclear without the description.",
   "also_on": []
  },
  {
@@ -224,36 +200,8 @@
   "tags": [
    "associate"
   ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "Lerer Hippeau",
-  "group": "vc",
-  "external_id": "100302352",
-  "title": "Strategy & Planning Lead, EMEA",
-  "company": "Zipline",
-  "url": "https://jobs.lererhippeau.com/companies/zipline/jobs/100302352-strategy-planning-lead-emea",
-  "locations": [
-   "Remote",
-   "United Arab Emirates",
-   "Europe",
-   "Africa",
-   "Middle East",
-   "Washington, DC, USA"
-  ],
-  "remote": true,
-  "posted": "2026-11-20",
-  "salary": "$176k-264k/yr",
-  "funds": [
-   "Lerer Hippeau"
-  ],
-  "tags": [
-   "director"
-  ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Practice partnerships associate is a partnerships/sales-adjacent role with a junior pay band. Poor fit.",
   "also_on": []
  },
  {
@@ -276,8 +224,8 @@
    "series_b",
    "director"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Director of study training strategy is a clinical/training function at a Series B, too senior and off-target.",
   "also_on": []
  },
  {
@@ -300,8 +248,8 @@
    "series_c_plus",
    "director"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Director of business development is a sales/BD role at a Series C+ company. Wrong function and senior.",
   "also_on": []
  },
  {
@@ -325,8 +273,8 @@
   "tags": [
    "senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "AI risk and governance principal is a risk/compliance role, not a target function, and is not clearly NYC-compatible.",
   "also_on": []
  },
  {
@@ -349,8 +297,8 @@
    "series_a",
    "associate"
   ],
-  "score": null,
-  "reason": "",
+  "score": 7,
+  "reason": "NYC Series A biz ops & strategy associate at the right level and stage; like the Pace and Coast biz ops roles you applied to. Scope unclear.",
   "also_on": []
  },
  {
@@ -373,8 +321,8 @@
    "series_c",
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Concierge partnerships manager is a customer-facing role with a low pay band, and Wunderkind is remote but not a target function.",
   "also_on": []
  },
  {
@@ -398,8 +346,8 @@
    "acquisition",
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 5,
+  "reason": "Deal desk lead at Alma in NYC. Deal desk is finance-adjacent, and you applied to an Alma director role, but it leans sales ops.",
   "also_on": [
    "Insight Partners"
   ]
@@ -425,8 +373,8 @@
    "acquisition",
    "entry_level"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Entry-level BDR is a quota-carrying sales role, explicitly excluded.",
   "also_on": []
  },
  {
@@ -449,8 +397,31 @@
   "tags": [
    "director"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Director of finance data, reporting & AI is a reporting/FP&A role, too senior at a large company, and remote location is unclear.",
+  "also_on": []
+ },
+ {
+  "source": "Insight Partners",
+  "group": "vc",
+  "external_id": "100797993",
+  "title": "Analyst, Office of the CEO",
+  "company": "Instalily Ai",
+  "url": "https://jobs.insightpartners.com/companies/instalily-ai-2/jobs/100797993-analyst-office-of-the-ceo",
+  "locations": [
+   "New York, NY, USA"
+  ],
+  "remote": false,
+  "posted": "2026-11-26",
+  "salary": "$90k-110k/yr",
+  "funds": [
+   "Insight Partners"
+  ],
+  "tags": [
+   "series_b"
+  ],
+  "score": 4,
+  "reason": "Office of the CEO is a target area, NYC, but analyst level and low pay band mean it's too junior for a post-MBA candidate.",
   "also_on": []
  },
  {
@@ -472,8 +443,81 @@
   "tags": [
    "entry_level"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Entry-level BDR is a sales role, excluded.",
+  "also_on": []
+ },
+ {
+  "source": "Insight Partners",
+  "group": "vc",
+  "external_id": "100667052",
+  "title": "Senior Manager, FP&A",
+  "company": "A Place for Mom",
+  "url": "https://jobs.insightpartners.com/companies/a-place-for-mom/jobs/100667052-senior-manager-fp-a",
+  "locations": [
+   "New York, NY, USA"
+  ],
+  "remote": false,
+  "posted": "2026-11-24",
+  "salary": "$135k-155k/yr",
+  "funds": [
+   "Insight Partners"
+  ],
+  "tags": [
+   "private_equity",
+   "senior"
+  ],
+  "score": 3,
+  "reason": "Senior manager FP&A is a pure FP&A role at a PE-backed company, which you've said you're not interested in.",
+  "also_on": []
+ },
+ {
+  "source": "Insight Partners",
+  "group": "vc",
+  "external_id": "100548005",
+  "title": "Enterprise Business Development Representative",
+  "company": "incident.io",
+  "url": "https://jobs.insightpartners.com/companies/incident-io-2/jobs/100548005-enterprise-business-development-representative",
+  "locations": [
+   "New York, NY, USA"
+  ],
+  "remote": false,
+  "posted": "2026-11-23",
+  "salary": "$100k-110k/yr",
+  "funds": [
+   "Insight Partners"
+  ],
+  "tags": [
+   "series_b",
+   "entry_level"
+  ],
+  "score": 1,
+  "reason": "Entry-level enterprise BDR is a quota-carrying sales role, excluded.",
+  "also_on": []
+ },
+ {
+  "source": "Insight Partners",
+  "group": "vc",
+  "external_id": "100537341",
+  "title": "Manager, Financial Planning & Analysis",
+  "company": "Covera Health",
+  "url": "https://jobs.insightpartners.com/companies/covera-health/jobs/100537341-manager-financial-planning-analysis",
+  "locations": [
+   "Remote",
+   "New York, NY, USA"
+  ],
+  "remote": true,
+  "posted": "2026-11-22",
+  "salary": "$135k-170k/yr",
+  "funds": [
+   "Insight Partners"
+  ],
+  "tags": [
+   "series_c",
+   "mid_senior"
+  ],
+  "score": 3,
+  "reason": "Pure FP&A manager role; you rejected pure FP&A (Motive Director FP&A). NYC-compatible but no capital strategy or IR component evident.",
   "also_on": []
  },
  {
@@ -497,8 +541,8 @@
   "tags": [
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 5,
+  "reason": "Crypto strategy & ops at Stripe in NYC; fintech tilt, but product S&O scope unclear and Stripe is late-stage; worth a glance.",
   "also_on": [
    "General Catalyst",
    "Khosla Ventures"
@@ -526,11 +570,63 @@
   "tags": [
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "Analyst-level finance & strategy role; likely too junior for post-MBA, though remote is NYC-compatible.",
   "also_on": [
    "General Catalyst",
    "Khosla Ventures"
+  ]
+ },
+ {
+  "source": "Thrive Capital",
+  "group": "vc",
+  "external_id": "100777620",
+  "title": "Business Development Representative",
+  "company": "Parabola",
+  "url": "https://jobs.thrivecap.com/companies/parabola/jobs/100777620-business-development-representative",
+  "locations": [
+   "San Francisco, CA, USA",
+   "New York, NY, USA"
+  ],
+  "remote": false,
+  "posted": "2026-11-26",
+  "salary": "$70k-75k/yr",
+  "funds": [
+   "Thrive Capital"
+  ],
+  "tags": [
+   "series_b",
+   "entry_level"
+  ],
+  "score": 1,
+  "reason": "Entry-level BDR, a quota-carrying sales role; explicitly excluded.",
+  "also_on": []
+ },
+ {
+  "source": "Thrive Capital",
+  "group": "vc",
+  "external_id": "100738919",
+  "title": "(Sr) Lead, Strategy & Operations",
+  "company": "Nourish",
+  "url": "https://jobs.thrivecap.com/companies/nourish/jobs/100738919-sr-lead-strategy-operations",
+  "locations": [
+   "New York, NY, USA"
+  ],
+  "remote": false,
+  "posted": "2026-11-25",
+  "salary": "",
+  "funds": [
+   "Thrive Capital",
+   "Next Legacy Partners"
+  ],
+  "tags": [
+   "series_c",
+   "mid_senior"
+  ],
+  "score": 7,
+  "reason": "Strategy & Ops Lead at a Series C NYC startup, like the Retirable and Authentic roles you applied to; '(Sr) Lead' seniority is a mild caveat.",
+  "also_on": [
+   "Traction"
   ]
  },
  {
@@ -571,8 +667,8 @@
   "tags": [
    "senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 5,
+  "reason": "M&A lead is relevant to corp dev, but the people-strategy focus and $200k+ senior pay suggest a stretch; description is unclear.",
   "also_on": [
    "General Catalyst",
    "Lux Capital",
@@ -599,8 +695,8 @@
   "tags": [
    "senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 8,
+  "reason": "Strategic Finance Lead at a Thrive-backed fintech AI company in NYC, like Dashlane and Spark Advisors; GTM/pricing focus and senior level are caveats.",
   "also_on": [
    "Khosla Ventures"
   ]
@@ -626,8 +722,8 @@
   "tags": [
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 4,
+  "reason": "GTM strategy & ops is sales-adjacent, not fundraising or capital strategy; NYC and strong brand, but a weak match to your targets.",
   "also_on": [
    "a16z",
    "Khosla Ventures"
@@ -654,8 +750,8 @@
   "tags": [
    "director"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "Director-level at Stripe with $217k-325k pay; too senior, and partnerships focus is off-target.",
   "also_on": [
    "General Catalyst",
    "Khosla Ventures"
@@ -681,8 +777,8 @@
    "ipo",
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "FP&A Lead at a public gaming company; pure FP&A, no startup or investor angle.",
   "also_on": []
  },
  {
@@ -705,8 +801,8 @@
    "series_c",
    "associate"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Entry-level BDR, a sales role; not a fit.",
   "also_on": []
  },
  {
@@ -729,8 +825,8 @@
   "tags": [
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 5,
+  "reason": "Strategy & Ops Manager on GTM at a GC-backed AI startup in NYC; plausible BizOps, but GTM focus is less aligned with finance and IR.",
   "also_on": []
  },
  {
@@ -753,8 +849,8 @@
   "tags": [
    "acquisition"
   ],
-  "score": null,
-  "reason": "",
+  "score": 4,
+  "reason": "GTM S&O at Windsurf, now acquired; the acquisition clouds the stage and scope, and the role is GTM-focused.",
   "also_on": []
  },
  {
@@ -778,8 +874,8 @@
   "tags": [
    "senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Partnerships management role is business development, not strategy or finance; seniority and pay are also off.",
   "also_on": [
    "Khosla Ventures",
    "Lux Capital"
@@ -806,9 +902,36 @@
    "acquisition",
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 4,
+  "reason": "GTM S&O at Cognition after an acquisition; GTM-focused, and unclear stage and scope.",
   "also_on": []
+ },
+ {
+  "source": "General Catalyst",
+  "group": "vc",
+  "external_id": "100652297",
+  "title": "Strategic Finance Lead",
+  "company": "Traba",
+  "url": "https://jobs.generalcatalyst.com/companies/traba-2/jobs/100652297-strategic-finance-lead",
+  "locations": [
+   "New York, NY, USA"
+  ],
+  "remote": false,
+  "posted": "2026-11-24",
+  "salary": "$150k-180k/yr",
+  "funds": [
+   "General Catalyst",
+   "Khosla Ventures"
+  ],
+  "tags": [
+   "series_a",
+   "mid_senior"
+  ],
+  "score": 9,
+  "reason": "Strategic Finance Lead at a Series A NYC startup backed by GC and Khosla; matches your top applied-to pattern (Spark, Dashlane) and stage sweet spot.",
+  "also_on": [
+   "Khosla Ventures"
+  ]
  },
  {
   "source": "General Catalyst",
@@ -830,8 +953,8 @@
    "ipo",
    "entry_level"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Entry-level BDR, a sales role, in Japan market; not a fit.",
   "also_on": []
  },
  {
@@ -856,8 +979,8 @@
    "series_f",
    "senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 6,
+  "reason": "Senior Manager Corp Dev in NYC is on-target functionally; Snap is a large public company and the senior level is a stretch.",
   "also_on": []
  },
  {
@@ -880,87 +1003,31 @@
   "tags": [
    "senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Industry Principal is a customer-facing role at Anthropic with $450k+ pay, so it's far too senior and not an investing role.",
   "also_on": []
  },
  {
   "source": "General Catalyst",
   "group": "vc",
-  "external_id": "78804913",
-  "title": "Venture Scout Fund Lead",
-  "company": "Redesign Health",
-  "url": "https://jobs.generalcatalyst.com/companies/redesign-health/jobs/78804913-venture-scout-fund-lead",
+  "external_id": "100513983",
+  "title": "Business Development Representative",
+  "company": "Parloa",
+  "url": "https://jobs.generalcatalyst.com/companies/parloa/jobs/100513983-business-development-representative",
   "locations": [
-   "San Francisco, CA, USA",
-   "Elkins Park, PA, USA",
    "New York, NY, USA"
   ],
   "remote": false,
-  "posted": "2026-05-14",
-  "salary": "$150k-175k/yr",
+  "posted": "2026-11-22",
+  "salary": "$80k-108k/yr",
   "funds": [
    "General Catalyst"
   ],
   "tags": [
-   "series_d",
-   "director"
+   "entry_level"
   ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "General Catalyst",
-  "group": "vc",
-  "external_id": "74472058",
-  "title": "Principal Product Manager - Platform",
-  "company": "Circle",
-  "url": "https://jobs.generalcatalyst.com/companies/circle/jobs/74472058-principal-product-manager-platform",
-  "locations": [
-   "United States",
-   "San Francisco, CA, USA",
-   "Portland, OR, USA",
-   "Austin, TX, USA",
-   "Charlotte, NC, USA",
-   "Houston, TX, USA",
-   "Toronto, ON, Canada",
-   "Phoenix, AZ, USA",
-   "Columbus, OH, USA",
-   "Nashville, TN, USA",
-   "Tampa, FL, USA",
-   "Kansas City, MO, USA",
-   "Miami, FL, USA",
-   "Minneapolis, MN, USA",
-   "San Diego, CA, USA",
-   "Boise, ID, USA",
-   "Columbia, MO, USA",
-   "Lima, Peru",
-   "Latin America",
-   "Philadelphia, PA, USA",
-   "Los Angeles, CA, USA",
-   "New York, NY, USA",
-   "Washington, DC, USA",
-   "Salt Lake City, UT, USA",
-   "Boston, MA, USA",
-   "Chicago, IL, USA",
-   "Seattle, WA, USA",
-   "Dallas, TX, USA",
-   "Atlanta, GA, USA",
-   "Raleigh, NC, USA"
-  ],
-  "remote": false,
-  "posted": "2026-04-16",
-  "salary": "$200k-260k/yr",
-  "funds": [
-   "General Catalyst"
-  ],
-  "tags": [
-   "ipo",
-   "director"
-  ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Entry-level BDR, a sales role; not a fit.",
   "also_on": []
  },
  {
@@ -984,8 +1051,8 @@
    "Senior",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Partnerships/BD role at Mixpanel; not strategic finance, VC, or CoS work, and leans commercial rather than investing.",
   "also_on": []
  },
  {
@@ -1012,8 +1079,8 @@
    "Senior",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 5,
+  "reason": "NYC strategy/execution manager at Databricks, a late-stage company; product-focused scope is unclear and the title is ambiguous, so it is worth a glance.",
   "also_on": []
  },
  {
@@ -1040,139 +1107,11 @@
    "Manager/Senior Manager",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 4,
+  "reason": "NYC-compatible strategy and ops, but GTM-focused at an AI startup; less finance and capital-strategy exposure than preferred. Description not seen.",
   "also_on": [
    "Lux Capital"
   ]
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "8205833003",
-  "title": "Capital Markets Specialist I (2027 Early Career Program)",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8205833003",
-  "locations": [
-   "New York, New York, United States",
-   "New York, New York"
-  ],
-  "remote": false,
-  "posted": "2026-11-19",
-  "salary": "$125k-188k/yr",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Junior",
-   "Mid"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "22a803c4-209a-4c89-b5b7-be945ad34052",
-  "title": "Business Development Representative",
-  "company": "Linq",
-  "url": "https://jobs.ashbyhq.com/linqapp/22a803c4-209a-4c89-b5b7-be945ad34052",
-  "locations": [
-   "San Francisco, California, United States",
-   "New York City, New York, United States",
-   "New York, New York",
-   "San Francisco, California"
-  ],
-  "remote": false,
-  "posted": "2026-11-18",
-  "salary": "$60k-80k/yr",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Mid",
-   "Series A"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "fc9e684d-ec27-4b7f-baff-7318ffcb0b64",
-  "title": "Chief of Staff",
-  "company": "Linq",
-  "url": "https://jobs.ashbyhq.com/linqapp/fc9e684d-ec27-4b7f-baff-7318ffcb0b64",
-  "locations": [
-   "San Francisco, California, United States",
-   "New York City, New York, United States",
-   "New York, New York",
-   "San Francisco, California"
-  ],
-  "remote": false,
-  "posted": "2026-11-18",
-  "salary": "$175k-200k/yr",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Mid",
-   "Senior",
-   "Series A"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "7203c5b9-ae19-4478-84ea-85a11d438174",
-  "title": "Business Development Representative - Fintech",
-  "company": "Plaid",
-  "url": "https://jobs.ashbyhq.com/plaid/7203c5b9-ae19-4478-84ea-85a11d438174",
-  "locations": [
-   "New York, New York, United States",
-   "New York, New York"
-  ],
-  "remote": true,
-  "posted": "2026-07-08",
-  "salary": "$92k-107k/yr",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Mid"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "f91d3207-247f-4e51-babb-24336904bb41",
-  "title": "Business Development Representative - Banking & Wealth",
-  "company": "Plaid",
-  "url": "https://jobs.ashbyhq.com/plaid/f91d3207-247f-4e51-babb-24336904bb41",
-  "locations": [
-   "New York, New York, United States",
-   "New York, New York"
-  ],
-  "remote": true,
-  "posted": "2026-07-08",
-  "salary": "$92k-107k/yr",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Mid"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
  },
  {
   "source": "a16z",
@@ -1194,8 +1133,8 @@
    "Junior",
    "Mid"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "Investor Operations is relevant, but the junior level and pay ($88-98k) are too low for a post-MBA candidate. Remote is fine.",
   "also_on": []
  },
  {
@@ -1219,8 +1158,8 @@
    "Mid",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Entry-level BDR role in SF; sales and not NYC, so not a fit.",
   "also_on": []
  },
  {
@@ -1256,8 +1195,8 @@
    "Senior",
    "Public"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Sales strategy at a public company, remote only in non-NYC states; not a fit.",
   "also_on": []
  },
  {
@@ -1281,8 +1220,8 @@
    "Senior",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 4,
+  "reason": "Structured finance matches the capital stack background, but the role is SF-based and the level is senior, so NYC is unlikely. Same pattern as the OpenAI roles you rejected.",
   "also_on": []
  },
  {
@@ -1307,8 +1246,8 @@
    "Senior",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Events strategy and ops at OpenAI in SF; wrong function and not NYC.",
   "also_on": []
  },
  {
@@ -1332,8 +1271,8 @@
    "Mid",
    "Series A"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "BDR manager is a sales role; not a fit.",
   "also_on": []
  },
  {
@@ -1356,8 +1295,8 @@
    "Mid",
    "Series A"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "BDR is a quota-carrying sales role; not a fit.",
   "also_on": []
  },
  {
@@ -1379,8 +1318,8 @@
   "tags": [
    "Director/Senior Director"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Director-level commercial strategy at Freenome; too senior and the sector and function are off, though remote.",
   "also_on": []
  },
  {
@@ -1404,158 +1343,8 @@
    "Mid",
    "Growth"
   ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "3533eaa8-56d1-4df8-973e-4745fe1dcce0",
-  "title": "Strategic Partnerships Lead - UK",
-  "company": "Rillet",
-  "url": "https://jobs.ashbyhq.com/rillet/3533eaa8-56d1-4df8-973e-4745fe1dcce0",
-  "locations": [
-   ""
-  ],
-  "remote": true,
-  "posted": "2026-11-09",
-  "salary": "",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Mid",
-   "Senior",
-   "Growth"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "b93abf51-f064-4923-ada8-7cc78c8939e8",
-  "title": "Business Development Representative - Enterprise",
-  "company": "Plaid",
-  "url": "https://jobs.ashbyhq.com/plaid/b93abf51-f064-4923-ada8-7cc78c8939e8",
-  "locations": [
-   "San Francisco, California, United States",
-   "San Francisco, California"
-  ],
-  "remote": true,
-  "posted": "2026-07-08",
-  "salary": "$92k-107k/yr",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Mid"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "5806201004",
-  "title": "Revenue Strategy Associate - AI Solutions Consulting",
-  "company": "Mercury",
-  "url": "https://job-boards.greenhouse.io/mercury/jobs/5806201004",
-  "locations": [
-   "San Francisco, CA, New York, NY, Portland, OR,",
-   "Remote within Canada",
-   "United States",
-   "Canada",
-   "San Francisco, California"
-  ],
-  "remote": true,
-  "posted": "2026-02-17",
-  "salary": "$112k-140k/yr",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Junior",
-   "Mid",
-   "Growth"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "2644d72d83a01000b9da2b8383350000",
-  "title": "Principal Product Manager - Platform",
-  "company": "Circle",
-  "url": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Principal-Product-Manager_JR100370",
-  "locations": [
-   "United States of America",
-   "United States"
-  ],
-  "remote": true,
-  "posted": "2025-05-05",
-  "salary": "$198k-241k/yr",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Mid",
-   "Senior"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "265a7e77-e6c0-4d04-ac35-23b86d21f810",
-  "title": "Business Development Representative - SMB",
-  "company": "Plaid",
-  "url": "https://jobs.ashbyhq.com/plaid/265a7e77-e6c0-4d04-ac35-23b86d21f810",
-  "locations": [
-   "San Francisco, California, United States",
-   "San Francisco, California"
-  ],
-  "remote": true,
-  "posted": "2026-05-04",
-  "salary": "$92k-107k/yr",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Mid"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "a16z",
-  "group": "vc",
-  "external_id": "0f979347-a9f9-4aa3-8689-b2a14a7675bf",
-  "title": "GTM Strategy and Operations, APAC",
-  "company": "Harvey",
-  "url": "https://jobs.ashbyhq.com/harvey/0f979347-a9f9-4aa3-8689-b2a14a7675bf",
-  "locations": [
-   ""
-  ],
-  "remote": true,
-  "posted": "2026-10-08",
-  "salary": "",
-  "funds": [
-   "a16z"
-  ],
-  "tags": [
-   "Growth"
-  ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "BDR sales role in Austin; not a fit.",
   "also_on": []
  },
  {
@@ -1578,8 +1367,8 @@
    "series_c",
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 9,
+  "reason": "Senior Strategy Associate in the Office of the CEO at a Series C Khosla-backed AI company in NYC; matches your special-projects target and applied AI tilt.",
   "also_on": []
  },
  {
@@ -1602,8 +1391,8 @@
    "series_c",
    "mid_senior"
   ],
-  "score": null,
-  "reason": "",
+  "score": 6,
+  "reason": "Same Office of the CEO program at Norm AI, NYC, but a pricing engine focus may be more specialized and less like strategic finance. Worth a glance.",
   "also_on": []
  },
  {
@@ -1627,8 +1416,8 @@
    "pre_seed",
    "director"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "Chief of Staff at a pre-seed biotech with a director-level tag; remote but early and off-sector, and scope is unclear.",
   "also_on": []
  },
  {
@@ -1651,8 +1440,79 @@
   "tags": [
    "security"
   ],
-  "score": null,
-  "reason": "",
+  "score": 6,
+  "reason": "NYC hybrid CoS to the President at a later-stage cybersecurity company; could be strategic, but it could skew EA-like and the title is ambiguous.",
+  "also_on": []
+ },
+ {
+  "source": "Traction",
+  "group": "aggregator",
+  "external_id": "51926a0ce7d3f0fd",
+  "title": "Private Wealth Advisor (Private Client - Personal Strategy) - Dallas area",
+  "company": "Personal Capital",
+  "url": "https://empower.wd12.myworkdayjobs.com/empower/job/TX-Dallas---Remote/Private-Wealth-Advisor--Private-Client---Personal-Strategy----Dallas-area_R0063855",
+  "locations": [
+   "TX Dallas - Remote, United States"
+  ],
+  "remote": true,
+  "posted": "2026-11-27",
+  "salary": "",
+  "funds": [
+   "Crosslink Capital"
+  ],
+  "tags": [
+   "fintech"
+  ],
+  "score": 1,
+  "reason": "Private wealth advisor role in Dallas; wrong function and location.",
+  "also_on": []
+ },
+ {
+  "source": "Traction",
+  "group": "aggregator",
+  "external_id": "6bae78876fef7835",
+  "title": "Corporate Development Senior Manager",
+  "company": "Trulia",
+  "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Manager--Corporate-Development_P750773",
+  "locations": [
+   "Remote-USA, United States"
+  ],
+  "remote": true,
+  "posted": "2026-11-27",
+  "salary": "",
+  "funds": [
+   "Aspect Management, LLC",
+   "Notation Capital Management, LLC"
+  ],
+  "tags": [
+   "proptech"
+  ],
+  "score": 4,
+  "reason": "Corp dev senior manager is on target in function, but Trulia is a mature Zillow-owned company, so venture exposure is limited. Remote US but NYC is likely allowed.",
+  "also_on": []
+ },
+ {
+  "source": "Traction",
+  "group": "aggregator",
+  "external_id": "e6c2787bb0700faa",
+  "title": "Corporate Development Manager",
+  "company": "Trulia",
+  "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Corporate-Development-Manager_P751866",
+  "locations": [
+   "Remote-USA, United States"
+  ],
+  "remote": true,
+  "posted": "2026-11-27",
+  "salary": "",
+  "funds": [
+   "Aspect Management, LLC",
+   "Notation Capital Management, LLC"
+  ],
+  "tags": [
+   "proptech"
+  ],
+  "score": 4,
+  "reason": "Corp dev manager role is on target in function, but Trulia is a mature Zillow subsidiary with limited venture exposure. Remote US, so NYC is likely compatible.",
   "also_on": []
  },
  {
@@ -1675,8 +1535,8 @@
   "tags": [
    "b2b-software"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "Head of Finance at a small B2B software company; likely accounting/finance-leadership heavy, not strategic. You marked a similar Pace role as maybe and Casap as not a fit.",
   "also_on": []
  },
  {
@@ -1698,8 +1558,31 @@
   "tags": [
    "fintech"
   ],
-  "score": null,
-  "reason": "",
+  "score": 4,
+  "reason": "Moonfare IR is a good functional match (LP/investor comms) and NYC, but 'Analyst' is likely too junior for a post-MBA with ~6 years of experience.",
+  "also_on": []
+ },
+ {
+  "source": "Traction",
+  "group": "aggregator",
+  "external_id": "de59d4102770062a",
+  "title": "Strategy & Operations Manager - Brokerage",
+  "company": "Savvy Wealth",
+  "url": "https://jobs.ashbyhq.com/savvy/02899bee-0645-44d9-9ab6-15acf945ff68",
+  "locations": [
+   "Remote - US, United States"
+  ],
+  "remote": true,
+  "posted": "2026-11-25",
+  "salary": "$117K - $131K",
+  "funds": [
+   "Canvas Prime"
+  ],
+  "tags": [
+   "fintech"
+  ],
+  "score": 3,
+  "reason": "Fintech strategy/ops, but the focus is brokerage operations, the pay band is low, and it's remote US without a clear NYC tie.",
   "also_on": []
  },
  {
@@ -1721,8 +1604,8 @@
   "tags": [
    "health"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Director-level pure FP&A in healthcare; you've rejected pure FP&A roles and Director titles, and NYC isn't specified.",
   "also_on": []
  },
  {
@@ -1744,8 +1627,8 @@
   "tags": [
    "b2b-software"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Director of FP&A: pure FP&A and too senior, like the Motive role you rejected; remote US only.",
   "also_on": []
  },
  {
@@ -1768,8 +1651,8 @@
   "tags": [
    "health"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Product management role in health, remote only; not in your target roles.",
   "also_on": []
  },
  {
@@ -1803,8 +1686,8 @@
   "tags": [
    "mobility"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "People Ops launch role; HR is outside your targets despite being in NYC.",
   "also_on": []
  },
  {
@@ -1833,8 +1716,8 @@
   "tags": [
    "unclassified"
   ],
-  "score": null,
-  "reason": "",
+  "score": 7,
+  "reason": "Strategic Finance Manager in fintech with an NYC option, similar to the Ramp/Figma strategic finance roles you applied to; credit card scope unclear.",
   "also_on": []
  },
  {
@@ -1857,8 +1740,8 @@
   "tags": [
    "unclassified"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "NYC and Inspired Capital-backed, but 'Client Strategy Operations Associate' sounds client-facing and operational, not strategic finance. Title is ambiguous.",
   "also_on": []
  },
  {
@@ -1882,8 +1765,8 @@
   "tags": [
    "industrial"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Program accreditation strategy at a health insurer is not finance, VC, or CoS work.",
   "also_on": []
  },
  {
@@ -1907,8 +1790,8 @@
   "tags": [
    "b2b-software"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "NYC strategy role, but partner deployment is GTM/partnerships at a late-stage company, outside your finance and capital focus.",
   "also_on": []
  },
  {
@@ -1931,8 +1814,8 @@
   "tags": [
    "health"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Remote enterprise tech/AI strategy director at an oncology biotech; too senior and the wrong sector.",
   "also_on": []
  },
  {
@@ -1954,8 +1837,8 @@
   "tags": [
    "b2b-software"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Senior Director of partner programs: too senior, partnerships/GTM, and remote with no NYC tie.",
   "also_on": []
  },
  {
@@ -1977,8 +1860,8 @@
   "tags": [
    "health"
   ],
-  "score": null,
-  "reason": "",
+  "score": 1,
+  "reason": "Healthcare consulting role at the consultant level, remote; not a fit.",
   "also_on": []
  },
  {
@@ -2000,8 +1883,60 @@
   "tags": [
    "fintech"
   ],
-  "score": null,
-  "reason": "",
+  "score": 4,
+  "reason": "NYC fintech in alternative investments, a relevant domain, but 'Internal Analyst' is likely entry-level and operational.",
+  "also_on": []
+ },
+ {
+  "source": "Traction",
+  "group": "aggregator",
+  "external_id": "16876a3333941922",
+  "title": "Head of Finance",
+  "company": "Berry Street",
+  "url": "https://apply.workable.com/j/4782C90943",
+  "locations": [
+   "New York, United States"
+  ],
+  "remote": false,
+  "posted": "2026-11-23",
+  "salary": "",
+  "funds": [
+   "Catalio Capital Management, LP",
+   "Northzone",
+   "Northzone Ventures",
+   "Village Global Management, L.L.C."
+  ],
+  "tags": [
+   "health"
+  ],
+  "score": 5,
+  "reason": "Head of Finance at a small NYC health startup; you rated Pace's similar role Maybe. Scope (fundraising/capital strategy) is unclear and it may skew accounting.",
+  "also_on": []
+ },
+ {
+  "source": "Traction",
+  "group": "aggregator",
+  "external_id": "113072e3a1e76d5b",
+  "title": "Strategic Operations Lead",
+  "company": "Berry Street",
+  "url": "https://apply.workable.com/j/F98E1BE949",
+  "locations": [
+   "New York, United States"
+  ],
+  "remote": false,
+  "posted": "2026-11-23",
+  "salary": "",
+  "funds": [
+   "Catalio Capital Management, LP",
+   "Northzone",
+   "Northzone Ventures",
+   "Village Global Management, L.L.C."
+  ],
+  "tags": [
+   "health"
+  ],
+  "score": 6,
+  "reason": "NYC Strategic Operations Lead at a small venture-backed startup; matches BizOps interest, but health sector and 'Lead' seniority are caveats. Scope unclear from title.",
   "also_on": []
  },
  {
@@ -2026,8 +1961,8 @@
   "tags": [
    "fintech"
   ],
-  "score": null,
-  "reason": "",
+  "score": 8,
+  "reason": "NYC CoS to the CEO at a fintech startup, like the Meow and Magic CoS roles you applied to. Title is ambiguous, so confirm it's strategic rather than EA-like.",
   "also_on": []
  },
  {
@@ -2056,8 +1991,8 @@
   "tags": [
    "unclassified"
   ],
-  "score": null,
-  "reason": "",
+  "score": 4,
+  "reason": "NYC option at SoFi, but 'Director' and a member-focused business ops scope at a large public company are likely too senior and too operational.",
   "also_on": []
  },
  {
@@ -2081,8 +2016,8 @@
   "tags": [
    "health"
   ],
-  "score": null,
-  "reason": "",
+  "score": 3,
+  "reason": "Corp dev matches your interest, but Director level at $168k+ is too senior (like Oscar.ai's Senior Director you rejected), and it's remote with no NYC tie.",
   "also_on": []
  },
  {
@@ -2107,8 +2042,8 @@
   "tags": [
    "fintech"
   ],
-  "score": null,
-  "reason": "",
+  "score": 7,
+  "reason": "NYC fintech/AI strategic finance lead at a venture-backed startup; strong sector fit, but the $230K+ band suggests it may be too senior, as with Citizen.",
   "also_on": []
  },
  {
@@ -2131,8 +2066,8 @@
   "tags": [
    "health"
   ],
-  "score": null,
-  "reason": "",
+  "score": 2,
+  "reason": "Senior Director regulatory role in biotech/health; too senior and off-target functionally. US-remote allows NYC, but my ratings show senior director titles are out of scope.",
   "also_on": []
  },
  {
@@ -2154,56 +2089,8 @@
   "tags": [
    "health"
   ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "Traction",
-  "group": "aggregator",
-  "external_id": "68fd489f02cdba19",
-  "title": "Senior Manager, FP&A",
-  "company": "Narvar",
-  "url": "https://job-boards.greenhouse.io/narvar/jobs/8386618",
-  "locations": [
-   "Remote - United States"
-  ],
-  "remote": true,
-  "posted": "2026-11-16",
-  "salary": "",
-  "funds": [
-   "Commerce Ventures",
-   "High Alpha"
-  ],
-  "tags": [
-   "unclassified"
-  ],
-  "score": null,
-  "reason": "",
-  "also_on": []
- },
- {
-  "source": "Traction",
-  "group": "aggregator",
-  "external_id": "5edf44559deb436f",
-  "title": "Strategy and Ops",
-  "company": "pallet.com",
-  "url": "https://job-boards.greenhouse.io/pallet/jobs/5274714007",
-  "locations": [
-   "San Francisco and New York City, United States"
-  ],
-  "remote": false,
-  "posted": "2026-10-25",
-  "salary": "",
-  "funds": [
-   "Activant Capital Group LLC",
-   "Contrary LLC"
-  ],
-  "tags": [
-   "mobility"
-  ],
-  "score": null,
-  "reason": "",
+  "score": 7,
+  "reason": "NYC BizOps & Strategy Associate at early-stage health startup, right level, like the Pace and Coda BizOps roles. Caveats: health sector, and scope unclear without description (could skew operational).",
   "also_on": []
  }
 ]
